@@ -2,7 +2,8 @@ import java.io.*;
 import java.util.*;
 public class FileHandling{
     public static void main(String[] args) throws FileNotFoundException{
-
+        File f = new File("a.txt");
+        System.out.println(f.exists());
         // try(InputStreamReader isr = new InputStreamReader(System.in)){
         //     System.out.println("Enter some letters: ");
         //     int letters = isr.read();
@@ -32,8 +33,9 @@ public class FileHandling{
         // }catch(IOException e){
         //     System.out.println(e.getMessage());
         // }
+        String line;
         try(BufferedReader br = new BufferedReader(new FileReader("out.txt"))){
-            while(br.readLine());
+            while((line = br.readLine())!=null);
             System.out.println("You Typed: " + br.readLine());
         }catch(IOException e){
             System.out.println(e.getMessage());
