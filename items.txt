@@ -1,0 +1,3 @@
+Item 1: Notebook
+Item 2: Pencil Box
+Item 3: Stapler
