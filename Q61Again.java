@@ -68,6 +68,7 @@ public class Q61Again{
             c1.join();
             c2.join();
             c3.join();
+
             System.out.println("State of Thread 1 after running: "+ c1.getState() + "isAlive(): "+c1.isAlive());
             System.out.println("State of Thread 2 after running: "+ c2.getState() + "isAlive(): "+ c2.isAlive());
             System.out.println("State of Thread 3 after running: "+ c3.getState() + "isAlive(): "+ c3.isAlive());
@@ -75,7 +76,9 @@ public class Q61Again{
             Counter1.read();
             Counter2.read();
             Counter3.read();
+            
             Counter.TotalPassengersServed();
+        
         }catch(InterruptedException e){
             System.out.println(e.getMessage());
         }
