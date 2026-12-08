@@ -12,6 +12,6 @@ public class StringMessageEncoder{
         }
     }
     public static void main(String[] args){
-        
+        StringMessageEncoder s = new StringMessageEncoder();
     }
 }
