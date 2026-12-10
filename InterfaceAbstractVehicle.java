@@ -2,7 +2,6 @@ import java.util.*;
 abstract class Vehicle{
     protected String model;
     protected int days;
-
     Vehicle(String model, int days){
         this.model = model;
         this.days = days;
@@ -17,7 +16,6 @@ class Car extends Vehicle{
     int calculateRent(){
         return 1500*days;
     }
-
 }
 class Bike extends Vehicle{
     Bike(String model, int Days){
@@ -36,6 +34,8 @@ public class InterfaceAbstractVehicle{
             new Car("Fortuner", 8);
         }
         int highest = v[0].calculateRent();
-        
     }
 }
+
+
+
