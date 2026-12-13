@@ -32,7 +32,6 @@ public class ExceptionHandlingCinemaSeatBooking{
                 }
             }
         }
-
         for(int i=0; i<seats.length; i++){
             System.out.println("Seat "+ (i+1) + " is booked by " + seats[i]);
         }

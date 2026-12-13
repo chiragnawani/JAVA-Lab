@@ -4,7 +4,6 @@ interface Flyable{
 interface Swimmable{
     void swim();
 }
-
 class Duck implements Flyable,Swimmable{
     @Override
     public void fly(){
@@ -15,7 +14,6 @@ class Duck implements Flyable,Swimmable{
         System.out.println("Cuck can swim");
     }
 }
-
 class Aeroplane implements Flyable{
     @Override
     public void fly(){
@@ -23,7 +21,6 @@ class Aeroplane implements Flyable{
     }
 
 }
-
 class Fish implements Swimmable{
     @Override
     public void swim(){
