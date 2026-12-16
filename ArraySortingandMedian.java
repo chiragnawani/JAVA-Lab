@@ -11,6 +11,7 @@ public class ArraySortingandMedian{
             }
         }
     }
+
     public static void main(String [] args){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter total numbers: ");
@@ -20,6 +21,7 @@ public class ArraySortingandMedian{
             System.out.print("Enter number "+ i + ": ");
             a[i] = sc.nextInt();
         }
+        
         sort(a);
         System.out.print("Sorted Array: ");
         for(int b: a){

@@ -16,7 +16,9 @@ public class Q59{
         }catch(IOException e){
             System.out.println(e.getMessage());
         }
+
         System.out.println("\n");
+        
         System.out.println("Reading back:");
         try(BufferedReader br = new BufferedReader(new FileReader("items.txt"))){
             String line;

@@ -59,16 +59,13 @@ public class Q61Again{
             Thread c3 = new Thread(Counter3);
             System.out.println("State of Thread 1 before running: "+ c1.getState());
             System.out.println("State of Thread 2 before running: "+ c2.getState());
-            System.out.println("State of Thread 3 before running: "+ c3.getState());
-            
+            System.out.println("State of Thread 3 before running: "+ c3.getState());    
             c1.start();
             c2.start();
             c3.start();
-
             c1.join();
             c2.join();
             c3.join();
-
             System.out.println("State of Thread 1 after running: "+ c1.getState() + "isAlive(): "+c1.isAlive());
             System.out.println("State of Thread 2 after running: "+ c2.getState() + "isAlive(): "+ c2.isAlive());
             System.out.println("State of Thread 3 after running: "+ c3.getState() + "isAlive(): "+ c3.isAlive());
