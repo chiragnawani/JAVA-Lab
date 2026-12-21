@@ -12,18 +12,14 @@ public class FileHandling{
         //         letters = isr.read();
         //     }
         //     isr.close();
-
         // }catch(IOException e){
         //     System.out.println(e.getMessage());
         // }
-
-
         // try(FileReader fr = new FileReader("out.txt")){
         //     int letters;
         //     while((letters = fr.read())!=-1){
         //         System.out.println((char) letters);
         //     }
-
         // }catch(IOException e){
         //     System.out.println(e.getMessage());
         // }

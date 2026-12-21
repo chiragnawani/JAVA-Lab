@@ -1,10 +1,12 @@
 import java.util.*;
 class ParkingFullException extends Exception{
+
     ParkingFullException(String message){
         super(message);
     }
 }
 class VehicleNotFoundException extends Exception{
+    
     VehicleNotFoundException(String message){
         super(message);
     }
