@@ -1,12 +1,10 @@
 import java.util.*;
 class ParkingFullException extends Exception{
-
     ParkingFullException(String message){
         super(message);
     }
 }
 class VehicleNotFoundException extends Exception{
-    
     VehicleNotFoundException(String message){
         super(message);
     }
@@ -14,7 +12,6 @@ class VehicleNotFoundException extends Exception{
 public class ExceptionHandlingParkingLot{
     private String[] slots = new int[3];
     static int count = 0;
-
     void parkVehicle(String number) throws ParkingFullException{
         if(Parking.count<3){
             slots[count] = number;
