@@ -3,12 +3,10 @@ public class ExceptionHandlingCinemaSeatBooking{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         String[] seats = new String[10];
-        
         for(int i = 0; i<3; i++){
             System.out.print("Enter Name: ");
             String name = sc.nextLine();
             boolean success = false;
-        
             try{
                 System.out.print("Enter Seat Number(1-10): ");
                 int seatNumber = sc.nextInt();
