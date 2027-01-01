@@ -12,7 +12,6 @@ public static void main(String[] args) {
     i2 = new JMenuItem("Item 2");
     i3 = new JMenuItem("Item 3");
     i4 = new JMenuItem("Item 4");
-
     menu.add(i1);
     menu.add(i2);
     submenu.add(i3);
