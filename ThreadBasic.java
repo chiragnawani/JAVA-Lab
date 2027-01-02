@@ -4,6 +4,7 @@ class A extends Thread{
     A(int n){
         this.n = n;
     }
+
     public void run(){
         if(n<=1){
             System.out.println("Not prime!");
@@ -22,6 +23,7 @@ class A extends Thread{
         }
     }
 }
+
 public class ThreadBasic{
     public static void main(String[] args){
         new A(7).start();
